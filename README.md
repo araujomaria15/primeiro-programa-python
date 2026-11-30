@@ -1,2 +1,2 @@
 # primeiro-programa-python
-Meu primeiro programa em Python - UC Programação de Aplicativos.
+UC Programação de Aplicativos.
